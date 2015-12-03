@@ -1,1 +1,1 @@
-Contact us: ethanbullvulpe@gmail.com && nxbt@gmail.com
+Contact us at ethanbullvulpe@gmail.com and nxbt@gmail.com
