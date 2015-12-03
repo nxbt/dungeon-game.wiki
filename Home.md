@@ -5,3 +5,4 @@ On here you'll find all if features for the game, the current state of that feat
 ## List of Features
 * [Entities](https://github.com/nxbt/dungeon-game/wiki/Entities)
 * [Items](https://github.com/nxbt/dungeon-game/wiki/Items)
+* [Dungeons]
