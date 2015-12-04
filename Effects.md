@@ -1,0 +1,2 @@
+# Effects 
+The effect class outlines an effect, which can be placed on entities. Effects have updates, which are triggered by the entity they inhabit. Equippable items have an effect that is applied to the entity they are equipped to. These effects disappear after one frame, but other effects have a timer, and only disappear when the timer hits zero.
