@@ -3,3 +3,7 @@ Quiet time in the game, which will happen a lot, will have a somber and dark moo
 
 ## Art Direction
 The art of the game will be based off of art from 16-bit games such as LoZ:LttP. The size of a tile is 32x32, so pixels will be noticeable, but there will still be much room in sprites for shading and detail. The game could apply filters, so during combat, the brightness and contrast increase, while out of combat, the contract and lighting is decreased.
+
+## Music
+During down time, music is slow and ambient. However, during combat, driving music begins to play. When combat ends, a sound effect transitions back to ambient music. The sound will be a louder, echoing version of a sword hit sound or enemy death sound.
+
