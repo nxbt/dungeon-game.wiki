@@ -2,6 +2,11 @@
 
 Dungeons are the setting of this game. Everything occurs within dungeons. Each dungeon is made of randomly generated floors of increasing difficulty going down.
 
+#Floors
+
+Floors are populated with enemies, loot, and other things!
+
+
 # Types of Floors
 * Rooms - An array of rooms, connected by winding hallways. (Implemented, Incomplete)
 * Castle - A complex of rooms, connected by doorways. (Implemented, Incomplete)
