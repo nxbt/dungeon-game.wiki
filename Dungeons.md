@@ -4,7 +4,7 @@ Dungeons are the setting of this game. Everything occurs within dungeons. Each d
 
 #Floors
 
-Floors are populated with enemies, loot, and other things!
+Floors will be populated with enemies, loot, and other things!
 
 
 # Types of Floors
