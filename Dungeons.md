@@ -7,7 +7,7 @@ Dungeons are the setting of this game. Everything occurs within dungeons. Each d
 Floors will be populated with enemies, loot, and other things!
 
 
-# Types of Floors
+# Types of Areas in Floor
 * Rooms - An array of rooms, connected by winding hallways. (Implemented, Incomplete)
 * Castle - A complex of rooms, connected by doorways. (Implemented, Incomplete)
 * Biospheres - A number of large ecologically filled circular rooms connected by tunnels. Green and Plant filled. (Implemented, Incomplete)
