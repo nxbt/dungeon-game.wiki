@@ -1,6 +1,6 @@
 # Welcome to the dungeon-game wiki!
 
-On here you'll find all if features for the game, the current state of that feature, and plans to improve the feature.
+On here you'll find all of the features in our game, the current state of that feature, and plans to improve the feature.
 
 
 dungeon-game is in it's very early stages - we haven't even picked a name yet! So forgive our dust on this wiki page untill more features and pages are added.
