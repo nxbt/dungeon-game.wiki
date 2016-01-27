@@ -7,6 +7,7 @@ The player is the character that the player of the game controls, in the future,
 
 # Enemies
 Enemies are characters that play the role of the game's antagonists. Many are generated randomly, contained on floors of a dungeon.
+*Goons - basic enemies that mindlessly follow the players.
 
 # NPCs
 NPCs are characters that interact with the player or enemies in a neutral way, often being store owners, etc.
