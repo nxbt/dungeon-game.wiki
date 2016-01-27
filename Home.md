@@ -2,6 +2,8 @@
 
 On here you'll find all if features for the game, the current state of that feature, and plans to improve the feature.
 
+
+Dungeon-game is in it's very early stages - we haven't even picked a name yet! So forgive our dust on this wiki page untill more features and pages are added.
 ## List of Features
 * [Entities](https://github.com/nxbt/dungeon-game/wiki/Entities)
 * [Items](https://github.com/nxbt/dungeon-game/wiki/Items)
