@@ -8,4 +8,5 @@ dungeon-game is in it's very early stages - we haven't even picked a name yet! S
 * [Entities](https://github.com/nxbt/dungeon-game/wiki/Entities): including Enemies and the player.
 * [Items](https://github.com/nxbt/dungeon-game/wiki/Items): including weapons, armor, consumables, and magical mediums!
 * [Dungeons](https://github.com/nxbt/dungeon-game/wiki/Dungeons): of many types and varieties... well soon.
+* [Characters](https://github.com/nxbt/dungeon-game/wiki/Characters): the characters in the game and story
 * [Planned Features](https://github.com/nxbt/dungeon-game/wiki/Planned-Features): cool stuff coming soon.
