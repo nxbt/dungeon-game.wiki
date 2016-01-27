@@ -5,7 +5,7 @@ On here you'll find all of the features in our game, the current state of that f
 
 dungeon-game is in it's very early stages - we haven't even picked a name yet! So forgive our dust on this wiki page untill more features and pages are added.
 ## List of Features
-* [Entities](https://github.com/nxbt/dungeon-game/wiki/Entities)
-* [Items](https://github.com/nxbt/dungeon-game/wiki/Items)
-* [Dungeons](https://github.com/nxbt/dungeon-game/wiki/Dungeons)
-* [Planned Features](https://github.com/nxbt/dungeon-game/wiki/Planned-Features)
+* [Entities](https://github.com/nxbt/dungeon-game/wiki/Entities): including Enemies and the player.
+* [Items](https://github.com/nxbt/dungeon-game/wiki/Items): including weapons, armor, consumables, and magical mediums!
+* [Dungeons](https://github.com/nxbt/dungeon-game/wiki/Dungeons): of many types and varieties... well soon.
+* [Planned Features](https://github.com/nxbt/dungeon-game/wiki/Planned-Features): cool stuff coming soon.
