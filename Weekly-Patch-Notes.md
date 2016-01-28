@@ -21,7 +21,25 @@ Here is a record of all of the features added in the past week, recorded every F
 * Consumables can be used by middle clicking on them in an inventory, or placing them into a hotkey slot and pressing 1-5.
 * Dropped items have a random angle.
 * Updated how movement and acceleration are handled to be more flexible.
-* Added a couple effects (heal, stamina regeneration, mana regeneration, stun, dizziness, immune).
+* Added a poison effect, which deals damage to a character in 30 frame intervals.
+* Player mana and stamina regen are handled by permanent effects
+* Weapons have a list of effects that they add to an character when they hit.
+* On the HUD there is now a list of currently active effects (only specific effects show).
+* Updated how everything in the game now references the world (by having a private variable instead of taking in the world for each function).
 
 #####Week 2 (1/29/16) 
-* TBD
+* Added a new type of weapon: medium. Mediums are used to cast spells, which have also been added.
+* A wand has been added. Wand is the first medium added to the game.
+* Wand currently has 2 spells to cast: fireball and heal. They can be cycled through using the O and P keys.
+* the fireball spell creates a fireball entity towards where the player is pointing.
+* the heal spell applies a heal effect to the player.
+* changed how projectiles are handled to be more flexible.
+* the effect icon on the HUD now has a background.
+* added the window class, for drag-able windows.
+* completely redesigned the inventory window. It's now made up of slot graphics and a new backdrop, and also extends the new window class.
+* The inventory window now has an exit button in the top right.
+* pressing ESC now closes the focused window.
+* Fixed bug where bows weren't consuming arrows.
+* HUD now displays contents of consumable slots and weapon slots. Clicking on the consumable slot will consume the item in that slot.
+* Added button to open the inventory to the HUD.
+* Moved the effect icons to the top right of the screen, instead of the top left.
