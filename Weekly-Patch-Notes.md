@@ -12,7 +12,7 @@ Here is a record of all of the features added in the past week, recorded every F
 * Arrow fired from bows now become items if they missed, and can be picked up.
 * Holding the left SHIFT key and clicking on a dropped item now automatically adds the item to your inventory.
 * Holding the left SHIFT key and hovering on a dropped item now pops up the item's description.
-* Enemies now have randomized drops based on their weapon.
+* Enemies now have randomized drops based on their items.
 * Added fight mode; you can't use weapons outside of fight mode, but you can't pick up items or access your inventory inside of fight mode.
 * Chests are randomly placed in rooms and have random loot.
 * Wearing the _Inconspicuous Hat_ now stops enemies from attacking you.
