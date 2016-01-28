@@ -2,6 +2,8 @@
 
 On here you'll find all of the features in our game, the current state of that feature, and plans to improve the feature.
 
+If you want to see development in progress, go to our [Weekly Change Log](https://github.com/nxbt/dungeon-game/wiki/Weekly-Patch-Notes).
+
 
 dungeon-game is in it's very early stages - we haven't even picked a name yet! So forgive our dust on this wiki page untill more features and pages are added.
 ## List of Features
