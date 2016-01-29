@@ -46,3 +46,4 @@ Here is a record of all of the features added in the past week, recorded every F
 * Added background for character portrait on the HUD for later use.
 * Added textured slots for consumable slots and weapon slots.
 * Reworked Visibility: characters now have a polygon that represents the area around them that they can see, entities that enter that area become permanently known to the character that sees them.
+* Optimized Visibility to run much faster.
