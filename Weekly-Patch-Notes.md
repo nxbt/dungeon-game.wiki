@@ -44,4 +44,5 @@ Here is a record of all of the features added in the past week, recorded every F
 * Added button to open the inventory to the HUD.
 * Moved the effect icons to the top right of the screen, instead of the top left.
 * Added background for character portrait on the HUD for later use.
-* Reworked Visibility: characters now have a polygon that represents the area around them that they can see, entities that enter that area become permanently known to the entity that sees them.
+* Added textured slots for consumable slots and weapon slots.
+* Reworked Visibility: characters now have a polygon that represents the area around them that they can see, entities that enter that area become permanently known to the character that sees them.
