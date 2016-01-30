@@ -43,7 +43,13 @@ Here is a record of all of the features added in the past week, recorded every F
 * HUD now displays contents of consumable slots and weapon slots. Clicking on the consumable slot will consume the item in that slot.
 * Added button to open the inventory to the HUD.
 * Moved the effect icons to the top right of the screen, instead of the top left.
+* Added dynamic background behind effect icons.
 * Added background for character portrait on the HUD for later use.
 * Added textured slots for consumable slots and weapon slots.
 * Reworked Visibility: characters now have a polygon that represents the area around them that they can see, entities that enter that area become permanently known to the character that sees them.
-* Optimized Visibility to run much faster.
+* Added item description pages, which contain in depth descriptions of the item. Can be accessed by holding SHIFT + right clicking on any item.
+* Added character's face to the HUD.
+* Certain calculations are staggered, where each entity only calculates them once every three frames to reduce lag.
+* Fixed (beef) jerky angle bug.
+* Removed OP bows and replaced them with reasonable bows
+* Enemies now start with a random angle, instead of them all facing to the right.
