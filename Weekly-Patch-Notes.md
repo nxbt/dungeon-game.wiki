@@ -53,3 +53,15 @@ Here is a record of all of the features added in the past week, recorded every F
 * Fixed (beef) jerky angle bug.
 * Removed OP bows and replaced them with reasonable bows
 * Enemies now start with a random angle, instead of them all facing to the right.
+
+#####Week 3 (2/8/16) 
+* Refactored Sword swinging.
+* Fixed Crash when pathing outside of an Area.
+* Started adding sounds engine.
+* Changed Entity constructor to take in floats for x and y.
+* Added background textures to HUD slots.
+* Added wiki pages for effects.
+* Added NPCs for the player to interact with.
+* Added speech bubbles for characters to talk thru.
+* Fixed Bug w/ fireballs and Arrows knockingback even when dealing 0 damage.
+* sight debug (F10) now renders shaded areas for sight.
