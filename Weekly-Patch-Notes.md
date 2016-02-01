@@ -63,5 +63,5 @@ Here is a record of all of the features added in the past week, recorded every F
 * Added wiki pages for effects.
 * Added NPCs for the player to interact with.
 * Added speech bubbles for characters to talk thru.
-* Fixed Bug w/ fireballs and Arrows knockingback even when dealing 0 damage.
-* sight debug (F10) now renders shaded areas for sight.
+* Fixed Bug w/ fireballs and Arrows knocking back even when dealing 0 damage.
+* Sight debug (F10) now renders shaded areas for sight.
