@@ -66,4 +66,4 @@ Here is a record of all of the features added in the past week, recorded every F
 * Fixed Bug w/ fireballs and Arrows knocking back even when dealing 0 damage.
 * Sight debug (F10) now renders shaded areas for sight.
 * Added gold, the game's currency.
-* Enemies now drop gold! (We're gonna be rich!)
+* Enemies now drop gold and gold can be found in chests! (We're gonna be rich!)
