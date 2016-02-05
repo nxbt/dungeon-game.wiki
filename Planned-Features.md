@@ -3,9 +3,7 @@ A collection of all planned features, possible features, and ideas, sorted by li
 
 ## Near Necessary Features
 Features that are almost guaranteed to make it into the game, as they are required for a central mechanic or important to the game feel.
-* NPC's - friendly characters that could buy and sell, or otherwise talk to the player
-* Gold and Keys - special items that don't take up space in your inventory, but have special functions
-* HUD UI - display for stats and other info/functions that is always in the same place on screen
+* Keys - Used to unlock things and open doors.
 
 ## Possible Features
 Features that may be in the game, but are not guaranteed, just likely.
