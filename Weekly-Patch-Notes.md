@@ -1,5 +1,5 @@
 #Weekly Patch Notes
-Here is a record of all of the features added in the past week, recorded every Friday night.
+Here is a record of all of the features added in the past week, recorded every Wednesday night. The first two weeks were recorded on Fridays, however, as weekly releases have been changed to Wednesdays, so will the weekly patch notes.
 
 #####Week 1 (1/22/16) 
 * Added Character class, many of the methods that were in Dynamic are now in Character, which extends Dynamic.
