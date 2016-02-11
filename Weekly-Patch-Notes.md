@@ -54,16 +54,28 @@ Here is a record of all of the features added in the past week, recorded every W
 * Removed OP bows and replaced them with reasonable bows
 * Enemies now start with a random angle, instead of them all facing to the right.
 
-#####Week 3 (2/8/16) 
+#####Week 3 (2/10/16) 
 * Refactored Sword swinging.
-* Fixed Crash when pathing outside of an Area.
+* Fixed Crash when pathing outside of an area.
 * Started adding sounds engine.
-* Changed Entity constructor to take in floats for x and y.
+* Fixed a bug where entities wouldn't appear in the right spot.
 * Added background textures to HUD slots.
 * Added wiki pages for effects.
-* Added NPCs for the player to interact with.
-* Added speech bubbles for characters to talk thru.
+* Added friendly NPCs for the player to interact with.
+* Added speech bubbles for characters to talk with.
 * Fixed Bug w/ fireballs and Arrows knocking back even when dealing 0 damage.
 * Sight debug (F10) now renders shaded areas for sight.
 * Added gold, the game's currency.
-* Enemies now drop gold and gold can be found in chests! (We're gonna be rich!)
+* Enemies now drop gold and gold can be found in chests. (We're gonna be rich!)
+* Picking up gold immediately adds it to your gold counter.
+* Added conversations that can be started by clicking on a speech bubble.
+* Dialogue options can be selected by clicking on them.
+* Dialogue follows a tree structure.
+* Added new effect: tangled; tangled characters can't move, but can still attack. 
+* Added a new spell: vines.
+* Vines can be shot out of the wand, and any enemy hit becomes tangled.
+* Created a criteria system. Criteria can be check to see if it's true at any time.
+* Updated chest spawning.
+* The player no longer regenerates mana normally.
+* Mana potions have been added to regen mana.
+* You can now dual wield weapons, weapons in your right hand can be used with the right mouse button.
