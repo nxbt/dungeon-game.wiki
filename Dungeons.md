@@ -6,6 +6,8 @@ Dungeons are the setting of this game. Everything occurs within dungeons. Each d
 
 Each floor is made up of a number of areas. These are working ideas and features and will almost certainly change over time.
 
+The top floor of each dungeon is a village, where the player is safe from enemies and may interact with the villagers to buy/sell items, discover the story, and meet the characters.
+
 
 # Types of Areas in Floor
 * Rooms - An array of rooms, connected by winding hallways. (Implemented, Incomplete)
