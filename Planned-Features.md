@@ -5,7 +5,8 @@ A collection of all planned features, possible features, and ideas, sorted by li
 Features that are almost guaranteed to make it into the game, as they are required for a central mechanic or important to the game feel.
 * Keys - Used to unlock things and open doors.
 
-## Possible Features
+## Probable Features
 Features that may be in the game, but are not guaranteed, just likely.
-* Bosses - powerful enemies found periodically in the dungeons
-* Lighting - to limit player view and add visual diversity
+* Bosses - powerful enemies found periodically in the dungeons, taking up whole floors
+* Intro/tutorial to teach the player basic game mechanics
+* Difficulty modulation based on player action
