@@ -5,7 +5,7 @@ Here is a record of all of the features added in the past week, recorded every W
 * Time traveled 6 month and 2 days into the future
 * Refactored everything
 * Minor text fixes
-* Newest weekly patch notes are now at the top of the page
+* (Actually though lots of changes that we can't be bothered to list here)
 
 #####Week 3 (2/10/16) 
 * Refactored Sword swinging.
