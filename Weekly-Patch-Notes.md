@@ -1,7 +1,28 @@
 #Weekly Patch Notes
-Here is a record of all of the features added in the past week, recorded every Wednesday night. The first two weeks were recorded on Fridays, but this was changed since weekly releases were also changed to Wednesdays.
+This is a record of all of the features added in the past, updated weekly, recorded after the last changes every Wednesday night.
 
-#####"Week" 4 (8/19/16)
+#####Week 5 (8/31/16)
+* Updated to a newer version of libGDX to take advantage of new features
+* Reworked pathfinding to use new libGDX AI
+* Added village castle generation
+* Started working on a tutorial sequence
+* Added doors back into the game
+* Added keys
+* Added locked doors
+* Added a guide NPC who will help you through the tutorial sequence
+* Added particle effects, which are pooled to reduce impact on lag
+* Enemies now bleed when hit
+* Torches now give off ember
+* Light from entities now only shows after the entity has been seen by the player
+* Enemies explode into chunks when killed
+* Added a dummy enemy that ignores the player - specifically for the tutorial sequence
+* Reworked castle generation
+* Added clickable tag to entities which will specify if the entity can be clicked on or not
+* Fixed a bug where the tiles would "smear" on the top and right sides of the 
+* Fixed a bug where popups would presist between floors
+* Various other bug fixes and optimizations
+
+#####Week 4 (8/19/16)
 * Time traveled 6 month and 2 days into the future
 * Refactored everything
 * Minor text fixes
