@@ -18,6 +18,14 @@ This is a record of all of the features added in the past, updated weekly, recor
 * Added a dummy enemy that ignores the player - specifically for the tutorial sequence
 * Reworked castle generation
 * Added clickable tag to entities which will specify if the entity can be clicked on or not
+* Created a new tutorial sequence to teach new players how to play the game
+* Added footprints
+* Characters on low life will bleed
+* Lights will turn on when first seen
+* New gold counter animation
+* Added bones sprite
+* Added bars
+* Fixed a bug where dual wielding swords would cause them to colide with each other
 * Fixed a bug where the tiles would "smear" on the top and right sides of the 
 * Fixed a bug where popups would presist between floors
 * Various other bug fixes and optimizations
